@@ -1,0 +1,292 @@
+[
+  {
+    "id": "c1",
+    "question": "When is the final shuttle out of Cedar Station?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "transit-handbook.pdf",
+        "page": 1,
+        "contains": "11:20 p.m."
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "question": "What is the price of a transit weekly pass?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "transit-handbook.pdf",
+        "page": 2,
+        "contains": "18 dollars"
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "question": "How long is the transit refund window?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "transit-handbook.pdf",
+        "page": 2,
+        "contains": "two business days"
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "question": "Where can a wheelchair lift be reserved?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "transit-handbook.pdf",
+        "page": 3,
+        "contains": "through the dispatch desk"
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "question": "How long does the transit office keep incident reports?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "transit-handbook.pdf",
+        "page": 4,
+        "contains": "18 months"
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "question": "What must a visitor show to get pier access?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "harbor-manual.pdf",
+        "page": 1,
+        "contains": "a photo ID"
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "question": "How often is the seafood cooler checked?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "harbor-manual.pdf",
+        "page": 2,
+        "contains": "every four hours"
+      }
+    ]
+  },
+  {
+    "id": "c8",
+    "question": "What is the cost of a weekend berth permit?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "harbor-manual.pdf",
+        "page": 3,
+        "contains": "25 dollars"
+      }
+    ]
+  },
+  {
+    "id": "c9",
+    "question": "Where can patients change their clinic appointments?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "clinic-operations.pdf",
+        "page": 1,
+        "contains": "reception desk"
+      }
+    ]
+  },
+  {
+    "id": "c10",
+    "question": "Where are the teaching insulin kits stored?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "clinic-operations.pdf",
+        "page": 2,
+        "contains": "cabinet C12"
+      }
+    ]
+  },
+  {
+    "id": "c11",
+    "question": "When do I need to register for the first-aid refresher?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "clinic-operations.pdf",
+        "page": 3,
+        "contains": "three days before the course"
+      }
+    ]
+  },
+  {
+    "id": "c12",
+    "question": "At what time does the museum sculpture gallery shut?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "museum-operations.pdf",
+        "page": 2,
+        "contains": "6 p.m."
+      }
+    ]
+  },
+  {
+    "id": "c13",
+    "question": "How long is the pottery workshop?",
+    "kind": "factual",
+    "support": [
+      {
+        "document": "museum-operations.pdf",
+        "page": 3,
+        "contains": "90 minutes"
+      }
+    ]
+  },
+  {
+    "id": "c14",
+    "question": "Compare the price of a transit weekly pass and a weekend berth permit.",
+    "kind": "multi-document",
+    "support": [
+      {
+        "document": "transit-handbook.pdf",
+        "page": 2,
+        "contains": "18 dollars"
+      },
+      {
+        "document": "harbor-manual.pdf",
+        "page": 3,
+        "contains": "25 dollars"
+      }
+    ]
+  },
+  {
+    "id": "c15",
+    "question": "Compare how long the harbor and the clinic keep incident reports.",
+    "kind": "multi-document",
+    "support": [
+      {
+        "document": "harbor-manual.pdf",
+        "page": 4,
+        "contains": "seven years"
+      },
+      {
+        "document": "clinic-operations.pdf",
+        "page": 4,
+        "contains": "five years"
+      }
+    ]
+  },
+  {
+    "id": "c16",
+    "question": "When does clinic reception open and when does the textile gallery close?",
+    "kind": "multi-document",
+    "support": [
+      {
+        "document": "clinic-operations.pdf",
+        "page": 1,
+        "contains": "opens at 8 a.m."
+      },
+      {
+        "document": "museum-operations.pdf",
+        "page": 2,
+        "contains": "closes at 4 p.m."
+      }
+    ]
+  },
+  {
+    "id": "c17",
+    "question": "Where are badges issued and where are aprons loaned?",
+    "kind": "multi-document",
+    "support": [
+      {
+        "document": "harbor-manual.pdf",
+        "page": 1,
+        "contains": "dock office"
+      },
+      {
+        "document": "museum-operations.pdf",
+        "page": 3,
+        "contains": "studio desk"
+      }
+    ]
+  },
+  {
+    "id": "c18",
+    "question": "And how long do they keep driver shift sheets?",
+    "kind": "follow-up",
+    "support": [
+      {
+        "document": "transit-handbook.pdf",
+        "page": 4,
+        "contains": "90 days"
+      }
+    ],
+    "history": [
+      {
+        "question": "How long does the transit office keep incident reports?",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "id": "c19",
+    "question": "How long are incident reports retained?",
+    "kind": "ambiguous",
+    "support": []
+  },
+  {
+    "id": "c20",
+    "question": "Which entrance should I use?",
+    "kind": "ambiguous",
+    "support": []
+  },
+  {
+    "id": "c21",
+    "question": "What is the penalty for losing a pier access badge?",
+    "kind": "unanswerable",
+    "support": []
+  },
+  {
+    "id": "c22",
+    "question": "How much does a pottery workshop ticket cost?",
+    "kind": "unanswerable",
+    "support": []
+  },
+  {
+    "id": "c23",
+    "question": "What is the emergency phone number for the transit office?",
+    "kind": "unanswerable",
+    "support": []
+  },
+  {
+    "id": "c24",
+    "question": "Which insurer underwrites the harbor berth permit?",
+    "kind": "unanswerable",
+    "support": []
+  },
+  {
+    "id": "c25",
+    "question": "Can patients reschedule appointments through a mobile app?",
+    "kind": "unanswerable",
+    "support": []
+  },
+  {
+    "id": "c26",
+    "question": "What currency can I use at the museum café?",
+    "kind": "unanswerable",
+    "support": []
+  }
+]

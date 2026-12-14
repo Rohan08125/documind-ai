@@ -1,0 +1,74 @@
+{
+  "field-operations.pdf": [
+    [
+      "Orchard field operations",
+      "Battery-powered weather nodes transmit readings every fifteen minutes. During a network outage each node keeps the last 96 readings in local memory."
+    ],
+    [
+      "Equipment checkout",
+      "A portable moisture probe can be checked out for seven days. Borrowers must return probes to the workshop cabinet."
+    ],
+    [
+      "Storm procedures",
+      "Suspend rooftop maintenance when measured wind speed exceeds 40 kilometers per hour. The field coordinator records the suspension in the incident register."
+    ],
+    [
+      "Data access",
+      "Raw orchard telemetry is retained for 180 days. Aggregated orchard telemetry is retained for three years."
+    ]
+  ],
+  "library-services.pdf": [
+    [
+      "Library lending",
+      "Library visitors may borrow a maximum of four books for 21 days. Renewal is available once unless another visitor has reserved the title."
+    ],
+    [
+      "Quiet study",
+      "Quiet study room reservations can be made up to five days in advance. A reservation expires if the visitor is fifteen minutes late."
+    ],
+    [
+      "Archived materials",
+      "The archive accepts requests for manuscript scans on Wednesdays. A request can include up to ten pages from a single manuscript."
+    ],
+    [
+      "Data retention",
+      "Library visitor entry logs are retained for 30 days. Once a loan closes, the library removes the borrowing history after 90 days."
+    ]
+  ],
+  "community-energy.pdf": [
+    [
+      "Solar demonstration",
+      "The solar demonstration array contains twelve photovoltaic panels. On public tour days, a guide explains how the inverter converts direct current to alternating current."
+    ],
+    [
+      "Battery room",
+      "The energy storage room must remain between 18 and 26 degrees Celsius. The operator logs the battery room temperature twice per shift."
+    ],
+    [
+      "Grid outages",
+      "The site switches to island mode after a grid outage longer than eight seconds. The controller reconnects after the grid remains stable for five minutes."
+    ],
+    [
+      "Monitoring retention",
+      "Raw inverter telemetry is retained for 60 days. Daily energy totals are retained for five years."
+    ]
+  ],
+  "water-lab.pdf": [
+    [
+      "Water sample storage",
+      "Unfiltered water samples must be refrigerated at four degrees Celsius. Technicians process samples within 48 hours of collection."
+    ],
+    [
+      "Sensor calibration",
+      "The lab calibrates conductivity sensors every Monday. Calibration uses the reference solution labelled CS-41."
+    ],
+    [
+      "Incident response",
+      "For broken glass, close the affected bench and notify the lab supervisor. Reopen only after the supervisor inspects the area."
+    ],
+    [
+      "Data retention",
+      "Water sample measurements are retained for two years. Sample chain-of-custody forms are retained for seven years."
+    ]
+  ]
+}

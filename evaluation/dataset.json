@@ -1,0 +1,219 @@
+[
+  {
+    "id": "q01",
+    "question": "How often do battery-powered weather nodes transmit readings?",
+    "support": [
+      {
+        "document": "field-operations.pdf",
+        "page": 1,
+        "contains": "every fifteen minutes"
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "After use, where should I put the handheld soil humidity meter?",
+    "support": [
+      {
+        "document": "field-operations.pdf",
+        "page": 2,
+        "contains": "workshop cabinet"
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "What wind speed triggers a stop to rooftop maintenance?",
+    "support": [
+      {
+        "document": "field-operations.pdf",
+        "page": 3,
+        "contains": "40 kilometers per hour"
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "How long is raw orchard telemetry retained?",
+    "support": [
+      {
+        "document": "field-operations.pdf",
+        "page": 4,
+        "contains": "180 days"
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "For what duration can a visitor keep borrowed library books?",
+    "support": [
+      {
+        "document": "library-services.pdf",
+        "page": 1,
+        "contains": "21 days"
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "How early can I book a quiet room for studying?",
+    "support": [
+      {
+        "document": "library-services.pdf",
+        "page": 2,
+        "contains": "five days in advance"
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "When does the library digitize historical handwriting for readers?",
+    "support": [
+      {
+        "document": "library-services.pdf",
+        "page": 3,
+        "contains": "on Wednesdays"
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "How long are library visitor entry logs retained?",
+    "support": [
+      {
+        "document": "library-services.pdf",
+        "page": 4,
+        "contains": "30 days"
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "What component changes DC into AC during the tour?",
+    "support": [
+      {
+        "document": "community-energy.pdf",
+        "page": 1,
+        "contains": "inverter converts direct current to alternating current"
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "How frequently does the operator log battery room temperature?",
+    "support": [
+      {
+        "document": "community-energy.pdf",
+        "page": 2,
+        "contains": "twice per shift"
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "How long must the grid be stable before the controller reconnects?",
+    "support": [
+      {
+        "document": "community-energy.pdf",
+        "page": 3,
+        "contains": "five minutes"
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "How long are daily energy totals retained?",
+    "support": [
+      {
+        "document": "community-energy.pdf",
+        "page": 4,
+        "contains": "five years"
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "At what temperature must unfiltered water samples be refrigerated?",
+    "support": [
+      {
+        "document": "water-lab.pdf",
+        "page": 1,
+        "contains": "four degrees Celsius"
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "Which solution is labelled CS-41?",
+    "support": [
+      {
+        "document": "water-lab.pdf",
+        "page": 2,
+        "contains": "reference solution labelled CS-41"
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "Who clears a work surface for use after shattered glass is removed?",
+    "support": [
+      {
+        "document": "water-lab.pdf",
+        "page": 3,
+        "contains": "supervisor inspects the area"
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "How long are sample chain-of-custody forms retained?",
+    "support": [
+      {
+        "document": "water-lab.pdf",
+        "page": 4,
+        "contains": "seven years"
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "Compare how long raw orchard telemetry and raw inverter telemetry are retained.",
+    "support": [
+      {
+        "document": "field-operations.pdf",
+        "page": 4,
+        "contains": "180 days"
+      },
+      {
+        "document": "community-energy.pdf",
+        "page": 4,
+        "contains": "60 days"
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "What is the registration price for a public tour?",
+    "support": []
+  },
+  {
+    "id": "q19",
+    "question": "Which currency is used to pay overdue fees?",
+    "support": []
+  },
+  {
+    "id": "q20",
+    "question": "What is the mass of the moon?",
+    "support": []
+  },
+  {
+    "id": "q21",
+    "question": "Who receives the annual sustainability award?",
+    "support": []
+  },
+  {
+    "id": "q22",
+    "question": "What is the emergency contact phone number?",
+    "support": []
+  }
+]

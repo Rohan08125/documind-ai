@@ -1,0 +1,29 @@
+services:
+  api:
+    build: .
+    environment:
+      DM_DATA_DIR: /app/data
+      DM_LLM_MODE: ${DM_LLM_MODE:-extractive}
+      DM_GROQ_API_KEY: ${DM_GROQ_API_KEY:-}
+      DM_GROQ_MODEL: ${DM_GROQ_MODEL:-openai/gpt-oss-120b}
+    ports: ["127.0.0.1:8000:8000"]
+    volumes:
+      - corpus:/app/data
+      - model-cache:/app/model-cache
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  ui:
+    build: .
+    command: ["python", "-m", "streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.headless=true"]
+    environment:
+      DM_API_URL: http://api:8000
+    ports: ["127.0.0.1:8501:8501"]
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  corpus:
+  model-cache:

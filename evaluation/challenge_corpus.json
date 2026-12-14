@@ -1,0 +1,74 @@
+{
+  "transit-handbook.pdf": [
+    [
+      "Night service",
+      "The last shuttle leaves Cedar Station at 11:20 p.m. Night buses stop at Harbor Gate on request."
+    ],
+    [
+      "Fare and refunds",
+      "A weekly pass costs 18 dollars. Riders must request a refund within two business days of purchase."
+    ],
+    [
+      "Accessibility",
+      "Passengers may book the wheelchair lift through the dispatch desk. The dispatch desk opens at 6 a.m."
+    ],
+    [
+      "Incident retention",
+      "The transit office retains incident reports for 18 months. Driver shift sheets are retained for 90 days."
+    ]
+  ],
+  "harbor-manual.pdf": [
+    [
+      "Pier access",
+      "Pier access badges are issued at the dock office. Visitors must present a photo ID."
+    ],
+    [
+      "Cold storage",
+      "Seafood samples must remain below 3 degrees Celsius. The cooler temperature is recorded every four hours."
+    ],
+    [
+      "Permit costs",
+      "A weekend berth permit costs 25 dollars. The permit is valid for two days."
+    ],
+    [
+      "Incident retention",
+      "The harbor records office retains incident reports for seven years. Berth assignment logs are retained for 60 days."
+    ]
+  ],
+  "clinic-operations.pdf": [
+    [
+      "Visits",
+      "Patients can reschedule appointments at the reception desk. Reception opens at 8 a.m."
+    ],
+    [
+      "Supply storage",
+      "Insulin demonstration kits are kept in cabinet C12. The teaching lab checks stock every Tuesday."
+    ],
+    [
+      "Training fees",
+      "The first-aid refresher costs 12 dollars. Registration closes three days before the course."
+    ],
+    [
+      "Incident retention",
+      "The clinic retains incident reports for five years. Workshop sign-in sheets are retained for 180 days."
+    ]
+  ],
+  "museum-operations.pdf": [
+    [
+      "Visitor access",
+      "Members enter through the east entrance. School groups gather at the west courtyard."
+    ],
+    [
+      "Gallery schedule",
+      "The textile gallery closes at 4 p.m. The sculpture gallery closes at 6 p.m."
+    ],
+    [
+      "Workshops",
+      "The pottery workshop lasts 90 minutes. The museum lends aprons at the studio desk."
+    ],
+    [
+      "Incident retention",
+      "The museum retains incident reports for two years. Audio guide checkout records are retained for 30 days."
+    ]
+  ]
+}
