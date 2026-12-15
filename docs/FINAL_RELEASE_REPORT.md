@@ -72,12 +72,7 @@ Start the UI in terminal 2.
 .\.venv\Scripts\python.exe -m streamlit run app.py --server.address=127.0.0.1 --server.port=8501
 ```
 
-On Linux, create the environment with python3.11 -m venv .venv and use .venv/bin/python for the commands above. Open the [app](http://127.0.0.1:8501) and [API docs](http://127.0.0.1:8000/docs). See the [demo sequence](PROJECT_PITCH.md).
-
-## Verified resume bullets
-
-- Built a Python RAG app with FastAPI and Streamlit for multi-PDF Q&A. Implemented page-cited evidence, persistent SQLite and FAISS retrieval, duplicate detection, and document deletion.
-- Benchmarked three retrieval modes across 48 labelled questions and improved full evidence coverage on an independent 26-question suite from 9/18 to 12/18, while reducing unsupported responses from 3/8 to 2/8 across all modes.
+On Linux, create the environment with python3.11 -m venv .venv and use .venv/bin/python for the commands above. Open the [app](http://127.0.0.1:8501) and [API docs](http://127.0.0.1:8000/docs). Try the public sample questions in the [README](../README.md#install-locally).
 
 ## GitHub release checklist
 

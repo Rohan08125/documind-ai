@@ -1,8 +1,18 @@
 # DocuMind AI
 
+[![Tests](https://github.com/Rohan08125/documind-ai/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rohan08125/documind-ai/actions/workflows/ci.yml)
+
 **Intelligent Document Retrieval and Question Answering System**
 
 DocuMind AI lets you upload a collection of PDFs, ask questions in natural language, and verify each answer against a document page. It addresses a common problem with searching manuals and reports. Exact keywords can miss paraphrases, while a fluent generated answer can conceal missing evidence.
+
+![DocuMind AI answering a question with a page citation and declining an unrelated question](assets/app-demo.png)
+
+## Project highlights
+
+- **Hybrid retrieval** combines FAISS semantic search and BM25 keyword search using reciprocal rank fusion, with optional cross-encoder reranking.
+- **Page-level citations** identify the source PDF, page number, and supporting quotation.
+- **Reproducible evaluation** compares semantic, BM25, and hybrid retrieval on 48 synthetic questions across two suites. Answer metrics measure local extractive mode.
 
 - Index multiple PDFs with page-level text extraction, configurable overlapping chunks, duplicate detection, persistent vectors, and document deletion.
 - Compare FAISS semantic search, BM25 keyword search, and reciprocal rank fusion. Adjust top-k and optionally rerank with a local cross-encoder.
@@ -83,11 +93,9 @@ In terminal 2, run `.venv/bin/python -m streamlit run app.py --server.address=12
 
 Open [DocuMind AI](http://127.0.0.1:8501). Upload the PDFs in [sample_documents](sample_documents), then ask “How long is raw orchard telemetry retained?” The source is field-operations.pdf, page 4. To see abstention, ask “What is the mass of the moon?”
 
-## Live demo
+## Citation detail
 
 The screenshots were captured from a running FastAPI and Streamlit instance with the four public sample PDFs.
-
-![DocuMind AI answering a PDF question and abstaining on an unrelated question](assets/app-demo.png)
 
 ![Expanded citation showing the supporting passage from field-operations.pdf page 4](assets/app-citation.png)
 
@@ -199,16 +207,12 @@ Pytest passed all 20 tests in both the working environment and a fresh Windows P
 - The single-user API shares a corpus and has no authentication. Long-term changes for broader deployment include authenticated tenancy, isolated PDF parsing, operational quotas, and approximate search evaluated against the exact index.
 - Groq calls are covered by mocked tests. Live hosted answers were unverified during the release audit because no API key was available. Docker startup and managed hosting also remain unverified.
 
-## Portfolio materials
+## Technical documentation
 
 - [Beginner guide and exercises](docs/BEGINNER_GUIDE.md)
 - [Code map](docs/CODE_MAP.md)
-- [Project pitch and demo sequence](docs/PROJECT_PITCH.md)
 - [Final technical release report](docs/FINAL_RELEASE_REPORT.md)
 - [Architecture](docs/ARCHITECTURE.md)
-- [Project walkthrough and two-minute presentation](docs/PROJECT_WALKTHROUGH.md)
-- [Technical interview guide](docs/INTERVIEW_GUIDE.md)
-- [Resume bullets](docs/RESUME_BULLETS.md)
 
 **GitHub description** · Multi-PDF question answering with page citations, local embeddings, FAISS and BM25 hybrid retrieval, and reproducible RAG evaluation.
 
@@ -219,6 +223,8 @@ Pytest passed all 20 tests in both the working environment and a fresh Windows P
 From the checkout, use `git add --dry-run .` to review what would be staged. The public source release includes the four original sample PDFs, sample-only screenshots, benchmark outputs, source code, docs, and CI. Git ignores local credentials, environments, indexes, scratch files, and other PDFs.
 
 ## References and license
+
+AI tools assisted with implementation, documentation, and review. The benchmark figures come from recorded runs, and the screenshots show the running application.
 
 Project code and the sample manuals were authored for this repository. External components retain their upstream licenses. The default models have their own model cards and terms.
 

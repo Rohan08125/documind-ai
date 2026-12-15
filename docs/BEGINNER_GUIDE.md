@@ -22,4 +22,4 @@ If three returned passages contain one relevant passage, Precision@3 is 1/3. If 
 4. Write a miniature two-source price question in [test_answer_selection.py](../tests/test_answer_selection.py). Remove one source and check that the comparison abstains.
 5. Add a new unsupported question to a scratch copy of the challenge dataset with an empty support list. Predict whether the selector will abstain, run the benchmark and inspect the returned passages. Explain the observed error before changing the heuristic.
 
-Continue with the [code map](CODE_MAP.md), then rehearse the [demo and pitch](PROJECT_PITCH.md).
+Continue with the [code map](CODE_MAP.md), then try the public sample questions in the [README](../README.md#install-locally).
